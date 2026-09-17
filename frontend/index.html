@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="balo">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BALOCHI AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header class="top-bar">
+
+            <div class="logo">
+                <span class="logo-mark">B</span>
+                <span class="logo-text">BALOCHI AI</span>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                <span>Online</span>
+            </div>
+
+        </header>
+
+
+        <main class="chat-area">
+
+            <section class="welcome">
+
+                <div class="ai-icon">B</div>
+
+                <h1>BALOCHI AI</h1>
+
+                <p>WELCOME "WASHAATKE"</p>
+                <p>HOW CAN I HELP YOU "Man Chatur Tai Kumak a Biknan"</p>
+
+            </section>
+<div class="messages" id="messages"></div>
+        </main>
+
+
+  <footer class="input-area">
+
+    <div class="input-container">
+
+        <div class="photo-preview" id="photoPreview"></div>
+        <!-- Attachment button -->
+        <button
+            class="tool-button"
+            id="attachButton"
+            type="button"
+            aria-label="Attach file"
+        >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21.44 11.05l-8.49 8.49a6 6 0 01-8.49-8.49l9.19-9.19a4 4 0 015.66 5.66l-9.2 9.19a2 2 0 01-2.83-2.83l8.49-8.48"/>
+            </svg>
+        </button>
+
+        <!-- Message input -->
+        <input
+            type="text"
+            id="messageInput"
+            placeholder="Wati Message a heda nebishta bakan.."
+            autocomplete="off"
+        >
+
+        <!-- Professional microphone -->
+        <button
+            class="tool-button"
+            id="micButton"
+            type="button"
+            aria-label="Voice input"
+        >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="9" y="3" width="6" height="11" rx="3"></rect>
+                <path d="M5 11a7 7 0 0014 0"></path>
+                <path d="M12 18v3"></path>
+                <path d="M8 21h8"></path>
+            </svg>
+        </button>
+
+        <!-- Send -->
+        <button
+            class="send-button"
+            id="sendButton"
+            type="button"
+            aria-label="Send message"
+        >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 2L11 13"></path>
+                <path d="M22 2l-7 20-4-9-9-4z"></path>
+            </svg>
+        </button>
+
+    </div>
+
+    <!-- Hidden photo/file selector -->
+    <input
+        type="file"
+        id="fileInput"
+        accept="image/*"
+        hidden
+    >
+
+</footer>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

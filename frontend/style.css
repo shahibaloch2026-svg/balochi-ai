@@ -1,0 +1,749 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 30px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-mark {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #111827;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 14px;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #22c55e;
+}
+
+.chat-area {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.welcome {
+    text-align: center;
+}
+
+.ai-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background: #111827;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.welcome h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    margin: 6px 0;
+    color: #6b7280;
+}
+
+.input-area {
+    padding: 20px 30px 30px;
+}
+
+.input-container {
+    max-width: 850px;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+}
+
+.input-container input {
+    flex: 1;
+    padding: 15px 18px;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    outline: none;
+    font-size: 16px;
+}
+
+.input-container button {
+    padding: 15px 24px;
+    border: none;
+    border-radius: 12px;
+    background: #111827;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+} 
+/* ========================================
+   BALOCHI AI - PROFESSIONAL UI UPGRADE
+   ======================================== */
+
+body {
+    background: #f7f8fc;
+    color: #111827;
+}
+
+/* Header */
+.top-bar {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 16px 32px;
+    border-bottom: 1px solid #e6e8ee;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.logo-mark {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.logo-text {
+    font-size: 21px;
+    letter-spacing: 0.8px;
+}
+
+/* Online status */
+.status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #f0fdf4;
+    color: #166534;
+    font-weight: 500;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+}
+
+/* Main chat area */
+.chat-area {
+    padding: 50px 20px;
+}
+
+/* Welcome section */
+.welcome {
+    width: min(650px, 100%);
+    padding: 45px 35px;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid #e8eaf0;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.06);
+}
+
+.ai-icon {
+    width: 78px;
+    height: 78px;
+    margin-bottom: 24px;
+    border-radius: 22px;
+    font-size: 34px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.15);
+}
+
+.welcome h1 {
+    font-size: 38px;
+    letter-spacing: -0.8px;
+    margin-bottom: 14px;
+}
+
+.welcome p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Message area */
+.input-area {
+    padding: 18px 30px 32px;
+    background: linear-gradient(
+        to top,
+        #f7f8fc 75%,
+        rgba(247, 248, 252, 0)
+    );
+}
+
+.input-container {
+    max-width: 900px;
+    padding: 6px;
+    background: white;
+    border: 1px solid #dfe3ea;
+    border-radius: 17px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+}
+
+.input-container input {
+    padding: 15px 16px;
+    border: none;
+    background: transparent;
+    font-size: 16px;
+}
+
+.input-container input:focus {
+    outline: none;
+}
+
+.input-container button {
+    padding: 14px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-container button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(15, 23, 42, 0.15);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .top-bar {
+        padding: 14px 18px;
+    }
+
+    .logo-text {
+        font-size: 18px;
+    }
+
+    .status {
+        font-size: 13px;
+        padding: 6px 9px;
+    }
+
+    .chat-area {
+        padding: 25px 15px;
+    }
+
+    .welcome {
+        padding: 35px 20px;
+        border-radius: 20px;
+    }
+
+    .welcome h1 {
+        font-size: 30px;
+    }
+
+    .input-area {
+        padding: 12px 15px 20px;
+    }
+
+    .input-container {
+        gap: 5px;
+    }
+
+    .input-container button {
+        padding: 13px 17px;
+    }
+}
+
+/* ========================================
+   PROFESSIONAL CHAT LAYOUT
+   ======================================== */
+
+.chat-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-y: auto;
+}
+
+.messages {
+    width: min(900px, 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 25px;
+    padding-bottom: 20px;
+}
+
+.message {
+    width: fit-content;
+    max-width: 75%;
+    padding: 12px 17px;
+    margin: 4px 0;
+    border-radius: 16px;
+    font-size: 15px;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.user-message {
+    align-self: flex-end;
+    background: #111827;
+    color: white;
+    border-bottom-right-radius: 5px;
+}
+
+.ai-message {
+    align-self: flex-start;
+    background: white;
+    color: #111827;
+    border: 1px solid #e5e7eb;
+    border-bottom-left-radius: 5px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+.user-message {
+    align-self: flex-end;
+    background: #ffffff;
+    color: #111827;
+    border: 1px solid #e5e7eb;
+    border-bottom-right-radius: 5px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+/* ========================================
+   BALOCHI AI - ADVANCED MESSAGE COMPOSER
+   ======================================== */
+
+.input-area {
+    padding: 18px 30px 30px;
+}
+
+.input-container {
+    max-width: 900px;
+    min-height: 62px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 7px 9px;
+
+    background: #ffffff;
+    border: 1px solid #dfe3ea;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 35px rgba(15, 23, 42, 0.08);
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.input-container:focus-within {
+    border-color: #cbd5e1;
+    box-shadow: 0 12px 38px rgba(15, 23, 42, 0.11);
+}
+
+.input-container input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 13px 8px;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #111827;
+    font-size: 16px;
+}
+
+.input-container input::placeholder {
+    color: #9ca3af;
+}
+
+/* Tool buttons */
+
+.tool-button,
+.send-button {
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 13px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.tool-button {
+    background: transparent;
+    color: #4b5563;
+}
+
+.tool-button:hover {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+.tool-button:active,
+.send-button:active {
+    transform: scale(0.94);
+}
+
+/* SVG icons */
+
+.tool-button svg {
+    width: 21px;
+    height: 21px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Send button */
+
+.send-button {
+    background: #111827;
+    color: #ffffff;
+}
+
+.send-button:hover {
+    background: #1f2937;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.18);
+}
+
+.send-button svg {
+    width: 20px;
+    height: 20px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .input-area {
+        padding: 12px 15px 20px;
+    }
+
+    .input-container {
+        min-height: 58px;
+        padding: 6px;
+        border-radius: 18px;
+    }
+
+    .input-container input {
+        font-size: 15px;
+        padding: 12px 5px;
+    }
+
+    .tool-button,
+    .send-button {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+    }
+
+    .tool-button svg {
+        width: 19px;
+        height: 19px;
+    }
+
+    .send-button svg {
+        width: 18px;
+        height: 18px;
+    }
+}
+/* ========================================
+   FIX: PROFESSIONAL COMPOSER BUTTONS
+   ======================================== */
+
+/* Attachment + microphone buttons */
+.input-container .tool-button {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    background: #ffffff;
+    color: #4b5563;
+
+    border: none;
+    border-radius: 13px;
+
+    cursor: pointer;
+
+    box-shadow: none;
+}
+
+.input-container .tool-button:hover {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+.input-container .tool-button svg {
+    width: 21px;
+    height: 21px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    display: block;
+}
+
+/* Send button */
+.input-container .send-button {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    background: #111827;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 13px;
+
+    cursor: pointer;
+}
+
+.input-container .send-button:hover {
+    background: #1f2937;
+}
+
+.input-container .send-button svg {
+    width: 20px;
+    height: 20px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    display: block;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .input-container .tool-button,
+    .input-container .send-button {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+    }
+
+    .input-container .tool-button svg {
+        width: 19px;
+        height: 19px;
+    }
+
+    .input-container .send-button svg {
+        width: 18px;
+        height: 18px;
+    }
+}
+/* ========================================
+   BALOCHI AI - PROFESSIONAL PHOTO MESSAGE
+   ======================================== */
+
+.photo-message {
+    padding: 6px;
+    max-width: 340px;
+    overflow: hidden;
+}
+
+.photo-message img {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+@media (max-width: 600px) {
+    .photo-message {
+        max-width: 75vw;
+    }
+
+    .photo-message img {
+        max-width: 100%;
+        max-height: 300px;
+    }
+}
+.photo-message {
+    position: relative;
+}
+
+.remove-photo {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(17, 24, 39, 0.8);
+    color: white;
+
+    font-size: 22px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.photo-message:hover .remove-photo {
+    opacity: 1;
+}
+
+.remove-photo:hover {
+    background: #111827;
+}
+/* ========================================
+   PHOTO PREVIEW
+   ======================================== */
+
+.photo-preview-remove {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+
+    width: 28px;
+    height: 28px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(17, 24, 39, 0.85);
+    color: white;
+
+    font-size: 20px;
+    line-height: 1;
+
+    cursor: pointer;
+}
+
+.photo-preview-remove:hover {
+    background: #111827;
+}
+/* ========================================
+   FINAL PHOTO SIZE CONTROL
+   ======================================== */
+
+.photo-preview-card {
+    width: 90px;
+    height: 68px;
+    padding: 3px;
+    overflow: hidden;
+}
+
+.photo-preview-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+/* ========================================
+   FINAL SENT PHOTO SIZE
+   ======================================== */
+
+.sent-photo {
+    display: block;
+    width: 240px;
+    max-width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+@media (max-width: 600px) {
+
+    .photo-preview-card {
+        width: 80px;
+        height: 60px;
+    }
+
+    .sent-photo {
+        width: 200px;
+        max-height: 190px;
+    }
+}
